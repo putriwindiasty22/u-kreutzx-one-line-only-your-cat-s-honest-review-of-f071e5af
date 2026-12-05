@@ -11,7 +11,7 @@ import os
 import sys
 
 ENTRY = (
-    "Kibble's late, doors stay shut, my bed is a warm laptop, "
+    "Kibble's late, doors stay locked, my bed is a warm laptop, "
     "and the 3am zoomies curfew is unenforceable \u2014 two stars."
 )
 
